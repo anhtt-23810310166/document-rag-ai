@@ -1,0 +1,22 @@
+# Biến môi trường chứa API Key bảo mật (CỰC KỲ QUAN TRỌNG)
+.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Thư mục chứa dữ liệu tạm và file nháp
+scratch/
+temp/
+.streamlit/
+
+# Môi trường ảo Python
+venv/
+.venv/
+env/
+ENV/
+
+# OS-specific files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+streamlit
+numpy
+faiss-cpu
+requests
+pypdf
+python-dotenv
